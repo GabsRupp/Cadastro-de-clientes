@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: #f1f1f1;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+    padding-top: 50px;
+}
+
+main{
+    background: white;
+    width: 600px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+main h2{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+form input{
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 12pt;
+}
+
+form button{
+    background: #28a745;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    padding: 6px;
+}
+
+form button:hover{
+    background: #1f8b39;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+ul li{
+    background: #f8f8f8;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 12pt;
+}
+
+ul li button{
+    background: #e63946;
+    border: none;
+    border-radius: 8px;
+    font-size: 14pt;
+    padding: 6px 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.dados {
+    display: flex;
+    flex-direction: column;
+}
+
+.dados .nome {
+    font-weight: bold;
+}
+
+.dados .email {
+    font-size: 14px;
+    color: #777;
+}
